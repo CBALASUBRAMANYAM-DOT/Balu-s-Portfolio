@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C. Balasubramanyam | Data Analyst</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<script src="intro.js"></script>
+<body>
+<div id="intro">
+  <img class="ava" src="myimage-no-background.png" alt="C. Balasubramanyam">
+  <h2>Hi, I’m Balasubramanyam</h2>
+  <button class="btn" id="enter">Enter portfolio</button>
+</div>
+<canvas id="net" aria-hidden="true"></canvas>
+<div id="progress"></div><div id="glow"></div>
+<header>
+  <a class="logo" href="#home">CBS</a>
+  <button id="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+  <nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#certs">Certifications</a><a href="#lab">Query lab</a><a href="#resume">Resume</a><a href="#contact">Contact</a></nav>
+  <button id="theme" aria-label="Change colour theme">◐</button>
+</header>
+
+<section id="home">
+  <canvas id="space" aria-hidden="true"></canvas>
+  <div class="hero">
+    <h1>C. Balasubramanyam</h1>
+    <h2 id="typed">Aspiring Data Analyst</h2>
+    <p>B.Tech Computer Science (AI &amp; DS) student and former Data Analyst Intern who turns messy data into clear answers with Python, SQL, Excel and Power BI.</p>
+    <a class="btn" href="#projects">View projects</a>
+    <a class="btn ghost" href="resume.pdf" download>Download resume</a>
+    <button class="btn ghost" id="replay">Replay intro</button>
+  </div>
+  <div class="photo" id="photo">
+    <i></i><i></i>
+    <div class="photo-hang">
+      <div class="photo-swing">
+        <span class="photo-rope" aria-hidden="true"></span>
+        <div class="card"><img src="myimage-no-background.png" alt="C. Balasubramanyam"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="stats">
+  <div><b data-n="6" data-d="0" data-s="">6</b><span>Certifications</span></div>
+  <div><b data-n="8.17" data-d="2" data-s="">8.17</b><span>CGPA</span></div>
+  <div><b class="stat-text">CSE</b><span>AI &amp; DS</span></div>
+  <div><b class="stat-text">Bengaluru</b><span>Location</span></div>
+</div>
+
+<section id="about" class="reveal about-motion">
+  <h3>About me</h3>
+  <div class="split">
+    <p class="big">I like asking why a number moved, then finding the evidence in the data.</p>
+    <div><p>I’m studying B.Tech in Computer Science with a focus on Artificial Intelligence and Data Science. I enjoy cleaning datasets, writing queries and building dashboards that people can read at a glance.</p>
+    <p>I’m looking for a Data Analyst role where I can learn quickly and support better decisions.</p></div>
+  </div>
+</section>
+
+<section id="services" class="reveal heavy-right">
+  <h3>What I do</h3>
+  <div class="grid">
+    <article><h4>Data cleaning and ETL</h4><p>Cleaning, validating and transforming data with Power Query, SQL and Python.</p></article>
+    <article><h4>Exploratory analysis</h4><p>Finding patterns, trends and performance indicators in structured datasets.</p></article>
+    <article><h4>Dashboards and KPI reporting</h4><p>Interactive Power BI dashboards with KPI cards and clear charts.</p></article>
+  </div>
+</section>
+
+<section id="process" class="reveal">
+  <h3>How I work</h3>
+  <div class="flow">
+    <button data-i="Retrieve and filter the data with SQL.">Collect</button>
+    <button data-i="Handle missing values and remove duplicates.">Clean</button>
+    <button data-i="Join tables and define measures.">Model</button>
+    <button data-i="Compare categories, locations and trends.">Explore</button>
+    <button data-i="Build a dashboard that supports a decision.">Present</button>
+  </div>
+  <p id="step">Retrieve and filter the data with SQL.</p>
+</section>
+
+<section id="skills" class="reveal">
+  <h3>Skills</h3>
+  <p class="hint">Select a skill to see how I use it.</p>
+  <div class="orbit" aria-hidden="true"><canvas id="globe"></canvas></div>
+  <div class="chips">
+    <button data-symbol="▤" data-i="Using joins, grouping, subqueries and window functions to query data.">SQL</button>
+    <button data-symbol="▦" data-i="Using pivot tables, lookups and formulas for quick analysis and reporting.">Excel</button>
+    <button data-symbol="▥" data-i="Building data models, DAX measures and interactive dashboards.">Power BI</button>
+    <button data-symbol="λ" data-i="Using Python to clean, analyse and visualize datasets.">Python</button>
+    <button data-symbol="∑" data-i="Using arrays and numerical operations to support data analysis.">NumPy</button>
+    <button data-symbol="▧" data-i="Cleaning, transforming and analysing tabular datasets.">Pandas</button>
+    <button data-symbol="▰" data-i="Creating charts to visualize data patterns and trends.">Matplotlib</button>
+    <button data-symbol="∿" data-i="Building statistical visualizations for exploratory data analysis.">Seaborn</button>
+    <button data-symbol="✦" data-i="Understanding foundational artificial intelligence concepts and applications.">AI Fundamentals</button>
+    <button data-symbol="⌕" data-i="Exploring patterns and testing explanations.">Data Analysis</button>
+    <button data-symbol="⇄" data-i="Shaping and combining data before reporting.">Power Query</button>
+    <button data-symbol="⑂" data-i="Version control and sharing project code.">GitHub</button>
+    <button data-symbol="◒" data-i="Choosing the chart that answers the question.">Data Visualization</button>
+  </div>
+  <output id="info">Using joins, grouping, subqueries and window functions to query data.</output>
+</section>
+
+<section class="reveal" id="cube3d">
+  <h3>Skill cube</h3>
+  <p class="hint"></p>
+  <button class="btn ghost" id="enable-cube-motion" type="button" hidden>Enable device motion</button>
+  <div class="stage cube-motion-viewport" id="cubestage" aria-label="Animated 3D skill cubes resting on a motion-controlled line">
+    <div class="cube-track" id="cube-track"><div class="cube-floor" aria-hidden="true"></div></div>
+  </div>
+</section>
+
+<section id="experience" class="reveal">
+  <h3>Experience</h3>
+  <ol class="line"><li><b>Data Analyst Intern, Alviora Innovations</b><span>March-April(2026) remote</span>
+    <ul>
+      <li>Retrieved, filtered and analysed structured datasets with SQL and MySQL for business reporting.</li>
+      <li>Cleaned, validated and transformed data to improve accuracy and consistency.</li>
+      <li>Used joins, aggregate functions, subqueries and GROUP BY to extract insights.</li>
+      <li>Identified patterns, trends and performance indicators.</li>
+      <li>Created Power BI dashboards with KPI cards and charts.</li>
+    </ul>
+  </li></ol>
+</section>
+
+<section id="education" class="reveal">
+  <h3>Education</h3>
+  <ol class="line"><li><b>B.Tech in Computer Science (AI &amp; DS)</b><span>Jeppiaar University, Chennai, 2023 to 2027. CGPA 8.17</span></li></ol>
+</section>
+
+<section id="projects" class="reveal">
+  <h3>Projects</h3>
+  <div class="grid">
+    <article class="project-card">
+      <div class="project-image">
+        <img src="amazon.jpeg" alt="E-commerce pricing strategy dashboard" loading="lazy">
+      </div>
+      <div class="project-content">
+        <span class="project-category">Pricing Analysis</span>
+        <h3>E-commerce pricing strategy</h3>
+        <p>Analyzed 1,465+ Amazon India product records to identify pricing patterns, customer ratings, and product demand. Generated insights into market trends and product performance.</p>
+        <div class="project-tech">
+          <span>SQL</span><span>Excel</span><span>Power BI</span>
+        </div>
+        <details><summary>What I did</summary><ul>
+          <li>Cleaned, validated and de-duplicated the data.</li>
+          <li>Queried categories, discounts, prices, ratings and rating counts.</li>
+          <li>Looked for over-discounting, using rating counts as a demand proxy.</li>
+          <li>Built a dashboard with KPI cards and discount and category comparisons.</li>
+        </ul></details>
+        <div class="project-links">
+          <a href="https://github.com/CBALASUBRAMANYAM-DOT" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="#" class="demo">Live Dashboard ↗</a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card">
+      <div class="project-image">
+        <img src="Zomato Business Model &amp; Revenue Breakdown_ How Zomato Works and Makes Money.jpeg" alt="Zomato business model and revenue breakdown" loading="lazy">
+      </div>
+      <div class="project-content">
+        <span class="project-category">Restaurant Market Analysis</span>
+        <h3>Food delivery and restaurant market analysis</h3>
+        <p>Analyzed 51,717 Bangalore restaurant records across 17 columns to identify customer preferences, ratings, pricing patterns, and delivery trends.
+</p>
+        <div class="project-tech">
+          <span>EXCEL</span><span>Python</span><span>PowerBI</span>
+        </div>
+        <details><summary>What I did</summary><ul>
+          <li>Handled missing values and duplicates.</li>
+          <li>Compared online and offline ordering, ratings, votes and pricing.</li>
+          <li>Evaluated restaurant density, cuisine popularity and price ranges by location.</li>
+          <li>Built a dashboard with location, cuisine and pricing insights.</li>
+        </ul></details>
+        <div class="project-links">
+          <a href="https://github.com/CBALASUBRAMANYAM-DOT" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="#" class="demo">Live Dashboard ↗</a>
+        </div>
+      </div>
+    </article>
+<!-- BMW SALES DASHBOARD -->
+<article class="project-card">
+
+    <div class="project-image">
+        <img src="bmw image.jpeg" alt="BMW Sales Dashboard">
+    </div>
+
+    <div class="project-content">
+        <span class="project-category">Power BI Dashboard</span>
+
+        <h3>BMW Sales Analysis Dashboard</h3>
+
+        <p>
+            An interactive dashboard analyzing BMW vehicle sales
+            from 2010 to 2024 across multiple vehicle models.
+            The project focuses on identifying sales trends,
+            model-wise performance and business insights.
+        </p>
+
+        <div class="project-tech">
+            <span>SQL</span>
+            <span>Excel</span>
+            <span>PowerBI</span>
+        </div>
+
+        <details><summary>What I did</summary><ul>
+            <li>Analyzed BMW vehicle sales from 2010 to 2024.</li>
+            <li>Compared sales across multiple vehicle models.</li>
+            <li>Identified sales trends and model-wise performance.</li>
+            <li>Presented business insights in an interactive dashboard.</li>
+        </ul></details>
+
+        <div class="project-links">
+            <a href="YOUR_BMW_GITHUB_LINK" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="YOUR_BMW_DASHBOARD_LINK" target="_blank" rel="noopener noreferrer">Live Dashboard ↗</a>
+        </div>
+    </div>
+</article>
+
+
+<!-- CHOCOLATE SALES DASHBOARD -->
+<article class="project-card">
+
+    <div class="project-image">
+        <img src="chocolate.jpeg" alt="Chocolate Sales Dashboard">
+    </div>
+
+    <div class="project-content">
+        <span class="project-category">Sales Analytics</span>
+
+        <h3>Chocolate Sales & Shipment Analysis</h3>
+
+        <p>
+            Developed an interactive dashboard to analyze chocolate
+            sales, shipment performance, product trends and category-wise
+            revenue. The project helps monitor sales performance and
+            identify business insights through visual reporting.
+        </p>
+
+        <div class="project-tech">
+            <span>SQL</span>
+            <span>Excel</span>
+            <span>PowerBI</span>
+        </div>
+
+        <details><summary>What I did</summary><ul>
+            <li>Analyzed chocolate sales and shipment performance.</li>
+            <li>Compared product trends and category-wise revenue.</li>
+            <li>Highlighted business insights through interactive reporting.</li>
+        </ul></details>
+
+        <div class="project-links">
+            <a href="YOUR_CHOCOLATE_GITHUB_LINK" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="YOUR_CHOCOLATE_DASHBOARD_LINK" target="_blank" rel="noopener noreferrer">Live Dashboard ↗</a>
+        </div>
+    </div>
+</article>
+
+  </div>
+</section>
+
+<section id="certs" class="reveal">
+  <h3>Certifications</h3>
+  <p class="hint">Auto-rotates every 2 seconds. Use Previous and Next to browse manually.</p>
+  <div class="stage"><div class="ring">
+    <article>
+      <a class="certificate-image" href="certificate-ibm-sql.png" target="_blank" rel="noopener noreferrer"><img src="certificate-ibm-sql.png" alt="IBM Skills Network SQL and Relational Databases 101 certificate"></a>
+      <h4>SQL and Relational Databases 101</h4><p>IBM Skills Network, April 4, 2026</p>
+    </article>
+    <article>
+      <a class="certificate-image" href="certificate-tata-visualisation.png" target="_blank" rel="noopener noreferrer"><img src="certificate-tata-visualisation.png" alt="Tata Forage Data Visualisation: Empowering Business with Effective Insights certificate"></a>
+      <h4>Data Visualisation: Empowering Business with Effective Insights</h4><p>Tata, Forage, April 11, 2026</p>
+    </article>
+    <article>
+      <a class="certificate-image" href="certificate-deloitte-analytics.png" target="_blank" rel="noopener noreferrer"><img src="certificate-deloitte-analytics.png" alt="Deloitte Data Analytics Job Simulation certificate"></a>
+      <h4>Data Analytics Job Simulation</h4><p>Deloitte, Forage, February 3, 2026</p>
+    </article>
+    <article>
+      <a class="certificate-image" href="certificate-ibm-python.png" target="_blank" rel="noopener noreferrer"><img src="certificate-ibm-python.png" alt="IBM Data Analysis with Python certificate"></a>
+      <h4>Data Analysis with Python</h4><p>IBM, January 12, 2026</p>
+    </article>
+    <article>
+      <a class="certificate-image" href="certificate-ibm-ai-fundamentals.png" target="_blank" rel="noopener noreferrer"><img src="certificate-ibm-ai-fundamentals.png" alt="IBM SkillsBuild AI Fundamentals: Foundations for Understanding AI certificate"></a>
+      <h4>AI Fundamentals: Foundations for Understanding AI</h4><p>IBM SkillsBuild, June 8, 2026</p>
+    </article>
+    <article>
+      <a class="certificate-image" href="certificate-infosys-eda.png" target="_blank" rel="noopener noreferrer"><img src="certificate-infosys-eda.png" alt="Infosys Springboard Exploratory Data Analysis certificate"></a>
+      <h4>Exploratory Data Analysis</h4><p>Infosys Springboard, June 28, 2026</p>
+    </article>
+  </div></div>
+  <button class="btn ghost" data-turn="1" aria-label="Previous certificate">Previous</button><button class="btn" data-turn="-1" aria-label="Next certificate">Next</button>
+</section>
+
+<section id="achievements" class="reveal">
+  <h3>Achievements and activities</h3>
+  <ul>
+    <li>Attended technical workshops and college training programmes.</li>
+    <li>Served as Team Lead for college events, coordinating activities and responsibilities.</li>
+  </ul>
+</section>
+
+<section id="lab" class="reveal">
+  <h3>Query lab</h3>
+  <p class="hint">Explore my projects, skills, and education.</p>
+  <div class="chips" id="queries">
+    <button data-q="projects">About my projects</button>
+    <button data-q="skills">SELECT * FROM skills</button>
+    <button data-q="education">SELECT * FROM education</button>
+  </div>
+  <div id="result" aria-live="polite"></div>
+</section>
+
+<section id="resume" class="reveal">
+  <h3>Resume</h3>
+  <a class="btn" href="resume.pdf" download>Download resume</a>
+  <a class="btn ghost" href="resume.pdf" target="_blank" rel="noopener noreferrer">Open resume</a>
+</section>
+
+<section id="contact" class="reveal">
+  <h3>Contact</h3>
+  <p class="hint"><a href="mailto:chaguthuribalu123@gmail.com">chaguthuribalu123@gmail.com</a><br><a href="tel:+918328050670">+91 83280 50670</a><br>Bengaluru, Karnataka<br><a href="https://linkedin.com/in/c-bala-subramanyam-725460320" target="_blank">LinkedIn</a> | <a href="https://github.com/CBALASUBRAMANYAM-DOT" target="_blank">GitHub</a></p>
+  <form id="form" action="https://formsubmit.co/chaguthuribalu123@gmail.com" method="POST">
+    <input type="hidden" name="_subject" value="New portfolio enquiry">
+    <input name="name" placeholder="Your name" aria-label="Your name" required>
+    <input name="email" type="email" placeholder="Your email" aria-label="Your email" required>
+    <textarea name="message" rows="5" placeholder="Your message" aria-label="Your message" required></textarea>
+    <button class="btn" type="submit">Send message</button>
+  </form>
+  <p class="hint">Your name, email, and message are sent through FormSubmit to deliver your enquiry. Confirm its activation email the first time you use the form.</p>
+</section>
+<button id="top" aria-label="Back to top">↑</button>
+<div id="toast" role="status"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>c:\Users\Balu\OneDrive\Pictures\Screenshots\Screenshot 2026-12-30 152323.png
